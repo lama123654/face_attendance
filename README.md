@@ -2,7 +2,7 @@
 
 A single Android app that records office attendance by recognising employees' faces at an entrance kiosk, backed by a Python FastAPI server and a MySQL database.
 
-Final-year BIT project by **Serina Tamang** · [College name] · 2026
+Final-year BIT project by [**lama123654**](https://github.com/lama123654) · [College name] · 2026
 
 ---
 
@@ -158,4 +158,4 @@ Server features were tested with automated scripts against a test database (atte
 
 ## Licence
 
-© 2026 Amrit Lama . All rights reserved. This repository is shared for academic assessment.
+© 2026 [lama123654](https://github.com/lama123654). All rights reserved. This repository is shared for academic assessment.
