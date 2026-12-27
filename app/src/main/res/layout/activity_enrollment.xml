@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Admin: guided 5-sample face enrollment -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/black"
+    android:orientation="vertical">
+
+    <!-- Screen title (set in code) -->
+    <TextView
+        android:id="@+id/screenTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="16dp"
+        android:paddingTop="12dp"
+        android:textAppearance="?attr/textAppearanceTitleLarge"
+        android:textColor="@android:color/white"
+        android:textStyle="bold" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="8dp"
+        android:layout_weight="1">
+
+        <androidx.camera.view.PreviewView
+            android:id="@+id/previewView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+        <com.example.attendancesystem.face.FaceOverlayView
+            android:id="@+id/overlay"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+        <ProgressBar
+            android:id="@+id/progress"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_gravity="center"
+            android:visibility="gone" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/textProgress"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="16dp"
+        android:paddingTop="12dp"
+        android:textColor="#BBBBBB" />
+
+    <TextView
+        android:id="@+id/textInstruction"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="16dp"
+        android:textColor="@android:color/white"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/textStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minLines="2"
+        android:paddingHorizontal="16dp"
+        android:paddingTop="4dp"
+        android:textColor="#FFC107" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingHorizontal="13dp"
+        android:paddingTop="8dp">
+
+        <ImageView
+            android:id="@+id/sample1"
+            android:layout_width="0dp"
+            android:layout_height="56dp"
+            android:layout_marginHorizontal="3dp"
+            android:layout_weight="1"
+            android:background="#333333"
+            android:contentDescription="@string/sample_n"
+            android:scaleType="fitCenter" />
+
+        <ImageView
+            android:id="@+id/sample2"
+            android:layout_width="0dp"
+            android:layout_height="56dp"
+            android:layout_marginHorizontal="3dp"
+            android:layout_weight="1"
+            android:background="#333333"
+            android:contentDescription="@string/sample_n"
+            android:scaleType="fitCenter" />
+
+        <ImageView
+            android:id="@+id/sample3"
+            android:layout_width="0dp"
+            android:layout_height="56dp"
+            android:layout_marginHorizontal="3dp"
+            android:layout_weight="1"
+            android:background="#333333"
+            android:contentDescription="@string/sample_n"
+            android:scaleType="fitCenter" />
+
+        <ImageView
+            android:id="@+id/sample4"
+            android:layout_width="0dp"
+            android:layout_height="56dp"
+            android:layout_marginHorizontal="3dp"
+            android:layout_weight="1"
+            android:background="#333333"
+            android:contentDescription="@string/sample_n"
+            android:scaleType="fitCenter" />
+
+        <ImageView
+            android:id="@+id/sample5"
+            android:layout_width="0dp"
+            android:layout_height="56dp"
+            android:layout_marginHorizontal="3dp"
+            android:layout_weight="1"
+            android:background="#333333"
+            android:contentDescription="@string/sample_n"
+            android:scaleType="fitCenter" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="12dp">
+
+        <Button
+            android:id="@+id/buttonRestart"
+            style="?attr/materialButtonOutlinedStyle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/start_over" />
+
+        <Button
+            android:id="@+id/buttonSave"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:layout_weight="1"
+            android:text="@string/save_enrollment" />
+    </LinearLayout>
+</LinearLayout>

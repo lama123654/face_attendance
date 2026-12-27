@@ -1,0 +1,497 @@
+<resources>
+    <string name="app_name">Office Attendance</string>
+
+    <!-- Home screen -->
+    <string name="home_title">Office Attendance</string>
+    <string name="home_subtitle">Face Recognition Attendance System</string>
+    <string name="section_attendance">Attendance</string>
+    <string name="section_employee">Employee</string>
+    <string name="section_admin">Admin</string>
+
+    <!-- Server connection -->
+    <string name="status_checking">Checking…</string>
+    <string name="status_connected">● Connected to server</string>
+    <string name="status_no_database">● Server is running, but the database is not available</string>
+    <string name="status_server_error">● Server error (code %1$d)</string>
+    <string name="status_unreachable">● Can\'t reach the server at %1$s\nTap to try again</string>
+    <string name="server_settings">Server settings</string>
+    <string name="server_dialog_title">Server address</string>
+    <string name="server_dialog_message">Emulator: http://10.0.2.2:8000/\nReal phone: your laptop\'s Wi-Fi address, e.g. http://192.168.1.10:8000/</string>
+    <string name="server_invalid">This isn\'t a valid address</string>
+    <string name="save">Save</string>
+    <string name="reset">Reset</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Login -->
+    <string name="login_title_admin">Admin Login</string>
+    <string name="login_title_employee">Employee Login</string>
+    <string name="hint_username">Username</string>
+    <string name="hint_employee_id">Employee ID (e.g. EMP001)</string>
+    <string name="hint_password">Password</string>
+    <string name="login">Log in</string>
+    <string name="logout">Log out</string>
+    <string name="error_required">Required</string>
+    <string name="error_unreachable">Can\'t reach the server. Check that it is running and the address in Server settings is right.</string>
+    <string name="error_server_code">Something went wrong (code %1$d)</string>
+    <string name="session_expired">Your login has expired. Please log in again.</string>
+
+    <!-- Admin home -->
+    <string name="admin_home_title">Admin</string>
+    <string name="welcome_admin">Welcome, %1$s (%2$s)</string>
+    <string name="activate_kiosk_button">Make this device the attendance kiosk</string>
+    <string name="activate_kiosk_title">Activate kiosk?</string>
+    <string name="activate_kiosk_message">This device will be allowed to record attendance for all employees. Only do this on the office entrance device.</string>
+    <string name="activate">Activate</string>
+    <string name="kiosk_activated_toast">This device is now the attendance kiosk</string>
+    <string name="kiosk_activated_here">This device is activated as the attendance kiosk.</string>
+    <string name="kiosk_not_activated_here">This device is not the attendance kiosk.</string>
+
+    <!-- Employee home -->
+    <string name="employee_home_title">My Attendance</string>
+    <string name="welcome_employee">Welcome, %1$s\n%2$s · %3$s</string>
+
+    <!-- Attendance (kiosk) -->
+    <string name="attendance_title">Attendance</string>
+    <string name="kiosk_not_activated">This device is not authorised for attendance.\n\nAn admin must activate it from the Admin section.</string>
+
+    <!-- Face test (temporary developer screen) -->
+    <string name="face_test">Face test</string>
+    <string name="camera_permission_needed">Camera permission is needed. Allow it in the phone\'s Settings > Apps > Office Attendance > Permissions.</string>
+    <string name="face_none">No face found. Look at the camera.</string>
+    <string name="face_many">%1$d faces found. Only one person, please.</string>
+    <string name="face_too_far">Move closer to the camera</string>
+    <string name="face_not_straight">Look straight at the camera</string>
+    <string name="face_good">✓ Good: one face, close enough, looking straight</string>
+    <string name="face_error">Face detection error: %1$s</string>
+
+    <!-- Face test step 2 -->
+    <string name="save_face">Save face A</string>
+    <string name="compare_face">Compare</string>
+    <string name="saved_face">Saved face</string>
+    <string name="compared_face">Compared face</string>
+    <string name="model_loaded">Model loaded in %1$d ms. Tap Save face A.</string>
+    <string name="model_missing">Can\'t load the face model: %1$s\nPut face_recognizer.tflite in app/src/main/assets.</string>
+    <string name="model_not_ready">The face model isn\'t ready yet.</string>
+    <string name="capturing">Taking photo…</string>
+    <string name="capture_failed">Photo failed: %1$s</string>
+    <string name="face_saved">Face A saved (%1$d numbers).</string>
+    <string name="similarity">Similarity:</string>
+    <string name="timing">Detect %1$d ms · Model %2$d ms</string>
+
+    <!-- Admin dashboard -->
+    <string name="dashboard_title">Admin Dashboard</string>
+    <string name="working_day">%1$s · Working day</string>
+    <string name="non_working_day">%1$s · Not a working day</string>
+    <string name="stat_total">Total employees</string>
+    <string name="stat_present">Present today</string>
+    <string name="stat_not_arrived">Not arrived yet</string>
+    <string name="stat_absent">Absent</string>
+    <string name="stat_inside">Inside now</string>
+    <string name="stat_late">Late arrivals</string>
+    <string name="stat_early">Left early</string>
+    <string name="stat_missing">Missing checkouts</string>
+    <string name="stat_overtime">Overtime today: %1$s h</string>
+    <string name="todays_attendance">Today\'s attendance</string>
+    <string name="no_attendance_today">No one has checked in yet today.</string>
+    <string name="last_updated">Updated %1$s · refreshes every 15 s (tap to refresh now)</string>
+    <string name="name_with_code">%1$s (%2$s)</string>
+    <string name="in_out_times">In %1$s · Out %2$s</string>
+    <string name="status_absent">Absent</string>
+    <string name="status_late">Late %1$d min</string>
+    <string name="status_early">Left %1$d min early</string>
+    <string name="status_missing">Missing checkout</string>
+    <string name="status_inside">Inside</string>
+    <string name="status_left">Left</string>
+    <string name="menu_employees">Employees</string>
+
+    <!-- Employee list -->
+    <string name="search_hint">Search name, email or EMP001</string>
+    <string name="status_label">Status: </string>
+    <string name="register_employee">+ Register employee</string>
+    <string name="no_employees">No employees found.</string>
+    <string name="code_and_designation">%1$s · %2$s</string>
+    <string name="active">Active</string>
+    <string name="inactive">Inactive</string>
+    <string-array name="status_filter">
+        <item>All</item>
+        <item>Active</item>
+        <item>Inactive</item>
+    </string-array>
+
+    <!-- Register / edit employee -->
+    <string name="register_employee_title">Register Employee</string>
+    <string name="edit_employee">Edit Employee</string>
+    <string name="employee_id_auto">The Employee ID (EMP001, EMP002…) is created automatically.</string>
+    <string name="hint_full_name">Full name</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_phone">Mobile (98XXXXXXXX or +977 98XXXXXXXX)</string>
+    <string name="hint_designation">Designation (job title)</string>
+    <string name="hint_joining_date">Joining date (tap to choose)</string>
+    <string name="hint_initial_password">First password (8+ characters)</string>
+    <string name="initial_password_help">Give this password to the employee. They must change it after their first login.</string>
+    <string name="error_name">Enter the full name</string>
+    <string name="error_email">Enter a valid email</string>
+    <string name="error_phone">Enter a Nepal mobile number: 10 digits starting with 9, optionally with +977</string>
+    <string name="error_designation">Enter the job title</string>
+    <string name="error_password_length">At least 8 characters</string>
+    <string name="employee_registered">Registered as %1$s</string>
+    <string name="saved">Saved</string>
+
+    <!-- Employee details -->
+    <string name="label_email">Email</string>
+    <string name="label_phone">Phone</string>
+    <string name="label_designation">Designation</string>
+    <string name="label_joining_date">Joining date</string>
+    <string name="label_face">Face enrollment</string>
+    <string name="face_enrolled">✓ Enrolled (%1$d samples)</string>
+    <string name="face_not_enrolled">Not enrolled yet</string>
+    <string name="edit_details">Edit details</string>
+    <string name="set_pin">Set kiosk PIN</string>
+    <string name="enroll_face">Enroll face</string>
+    <string name="deactivate">Deactivate employee</string>
+    <string name="reactivate">Reactivate employee</string>
+    <string name="deactivate_title">Deactivate?</string>
+    <string name="reactivate_title">Reactivate?</string>
+    <string name="deactivate_message">%1$s won\'t be able to log in or mark attendance. Their records are kept.</string>
+    <string name="reactivate_message">%1$s will be able to log in and mark attendance again.</string>
+    <string name="set_pin_title">Kiosk PIN</string>
+    <string name="set_pin_message">6 digits. Used at the kiosk only if face recognition fails. Setting a new PIN also unlocks a locked PIN.</string>
+    <string name="pin_hint">6-digit PIN</string>
+    <string name="error_pin">Enter exactly 6 digits</string>
+    <string name="pin_saved">PIN saved</string>
+
+    <string name="employee_details">Employee Details</string>
+
+    <!-- Attendance records -->
+    <string name="menu_attendance_records">Attendance records</string>
+    <string name="employee_attendance">Employee Attendance</string>
+    <string name="from_date">From %1$s</string>
+    <string name="to_date">To %1$s</string>
+    <string name="show_label">Show: </string>
+    <string name="add_attendance">+ Add attendance manually</string>
+    <string name="no_records">No records for these dates.</string>
+    <string name="records_summary">%1$d records · %2$d need fixing (tap a missing check-out, missing check-in or absent record)</string>
+    <string name="record_top">%1$s · %2$s (%3$s)</string>
+    <string name="record_middle">In %1$s · Out %2$s · %3$s h · Overtime %4$s h</string>
+    <string name="record_methods">Verified in: %1$s · out: %2$s</string>
+    <string name="only_missing_can_be_corrected">Only missing check-out, missing check-in and absent records can be fixed here.</string>
+    <string name="error_date_order">"To" can\'t be before "From". Dates adjusted.</string>
+    <string name="error_date_range">Please choose one year or less. Dates adjusted.</string>
+    <string-array name="attendance_filter">
+        <item>All</item>
+        <item>Present</item>
+        <item>Absent</item>
+        <item>Missing checkout</item>
+        <item>Missing check-in</item>
+        <item>Late only</item>
+    </string-array>
+
+    <!-- Checkout correction -->
+    <string name="correct_checkout_title">Correct missing checkout</string>
+    <string name="correct_info">%1$s (%2$s)\n%3$s · checked in at %4$s\n\nEnter the time they actually left, after checking (e.g. with their manager).</string>
+    <string name="choose_checkout_time">Choose checkout time</string>
+    <string name="checkout_time_chosen">Checkout time: %1$s</string>
+    <string name="hint_reason">Reason (at least 5 characters)</string>
+    <string name="error_choose_time">Choose the checkout time</string>
+    <string name="error_checkout_after_checkin">Checkout must be after the check-in time</string>
+    <string name="error_reason">Enter a reason (at least 5 characters)</string>
+    <string name="correction_saved">Checkout corrected. Working hours: %1$s</string>
+
+    <!-- Manual entry -->
+    <string name="manual_entry_title">Add Attendance</string>
+    <string name="manual_entry_help">For when the kiosk or server wasn\'t working. It replaces an "Absent" mark. The record is saved as MANUAL with your admin name and the reason.</string>
+    <string name="label_employee">Employee</string>
+    <string name="date_chosen">Date: %1$s</string>
+    <string name="choose_check_in">Choose check-in time</string>
+    <string name="check_in_chosen">Check-in: %1$s</string>
+    <string name="choose_check_out">Choose check-out time (optional)</string>
+    <string name="check_out_chosen">Check-out: %1$s</string>
+    <string name="clear_check_out">Remove check-out time</string>
+    <string name="error_choose_employee">Choose an employee</string>
+    <string name="error_choose_check_in">Choose the check-in time</string>
+    <string name="no_active_employees">There are no active employees.</string>
+    <string name="manual_saved">Attendance added for %1$s on %2$s</string>
+    <string name="view_attendance">View attendance</string>
+
+    <!-- Reports -->
+    <string name="menu_reports">Reports</string>
+    <string name="label_report_type">Report</string>
+    <string name="label_period">Period</string>
+    <string name="all_employees">All employees</string>
+    <string name="view_report">View report</string>
+    <string name="download_excel">Excel</string>
+    <string name="download_pdf">PDF</string>
+    <string name="report_count">%1$d rows</string>
+    <string name="report_preview_limit">Showing the first %1$d here. Download Excel or PDF for all rows.</string>
+    <string name="summary_line1">Present %1$d · Absent %2$d · Late %3$d · Left early %4$d</string>
+    <string name="summary_line2">Missing check-outs %1$d · Missing check-ins %2$d · Hours %3$s · Overtime %4$s h</string>
+    <string name="downloading">Downloading…</string>
+    <string name="download_failed">Download failed: %1$s</string>
+    <string name="saved_to">Saved to %1$s</string>
+    <string name="no_app_to_open">Saved, but no app on this phone can open this file type. Find it in Downloads.</string>
+    <string-array name="report_types">
+        <item>Attendance (all records)</item>
+        <item>Summary by employee</item>
+        <item>Late arrivals</item>
+        <item>Early departures</item>
+        <item>Missing checkouts</item>
+        <item>Overtime</item>
+        <item>Absences</item>
+        <item>Missing check-ins</item>
+    </string-array>
+    <string-array name="report_periods">
+        <item>Today (daily)</item>
+        <item>This week (weekly)</item>
+        <item>This month (monthly)</item>
+        <item>Custom dates</item>
+    </string-array>
+
+    <!-- Office settings -->
+    <string name="menu_settings">Office settings</string>
+    <string name="settings_help">One schedule for all employees. New check-ins and check-outs use these values; finished records keep theirs.</string>
+    <string name="office_start">Office starts: %1$s</string>
+    <string name="office_end">Office ends: %1$s</string>
+    <string name="absence_time">Mark absences after: %1$s</string>
+    <string name="absence_help">On working days, employees with no check-in by this time are marked absent (unless nobody came, e.g. a holiday).</string>
+    <string name="hint_grace">Late grace period (minutes, 0–120)</string>
+    <string name="hint_min_overtime">Minimum overtime (minutes, 0–240)</string>
+    <string name="label_working_days">Working days</string>
+    <string name="day_sun">Sun</string>
+    <string name="day_mon">Mon</string>
+    <string name="day_tue">Tue</string>
+    <string name="day_wed">Wed</string>
+    <string name="day_thu">Thu</string>
+    <string name="day_fri">Fri</string>
+    <string name="day_sat">Sat</string>
+    <string name="error_end_after_start">The office end time must be after the start time.</string>
+    <string name="error_absence_time">The absence marking time must be between the start and end times.</string>
+    <string name="error_grace">0 to %1$d minutes</string>
+    <string name="error_min_overtime">0 to %1$d minutes</string>
+    <string name="error_check_fields">Please check the highlighted fields.</string>
+    <string name="error_working_days">Choose at least one working day.</string>
+    <string name="settings_saved">Settings saved</string>
+
+    <!-- Admin accounts -->
+    <string name="menu_admins">Admin accounts</string>
+    <string name="admins_count">%1$d admin accounts. All admins have the same permissions.</string>
+    <string name="admins_help">Give each admin their own account, so corrections show who made them. The last active admin can\'t be deactivated.</string>
+    <string name="add_admin">+ Add admin</string>
+    <string name="change_my_password">Change my password</string>
+    <string name="deactivate_short">Deactivate</string>
+    <string name="reactivate_short">Reactivate</string>
+    <string name="deactivate_admin_message">%1$s won\'t be able to log in. Their past corrections still show their name.</string>
+    <string name="reactivate_admin_message">%1$s will be able to log in again.</string>
+    <string name="hint_new_password">New password (8+ characters)</string>
+    <string name="hint_confirm_password">Type the password again</string>
+    <string name="hint_current_password">Current password</string>
+    <string name="error_username">3–50 letters, numbers, _ or . (no spaces)</string>
+    <string name="error_password_match">The passwords don\'t match</string>
+    <string name="error_password_same">Must be different from the current password</string>
+    <string name="admin_created">Admin %1$s created</string>
+    <string name="password_changed">Password changed</string>
+
+    <!-- Employee section -->
+    <string name="today_title">Today</string>
+    <string name="not_checked_in_today">Not checked in yet today</string>
+    <string name="this_month_title">This month (%1$s)</string>
+    <string name="label_present_days">Present</string>
+    <string name="label_absent_days">Absent</string>
+    <string name="label_late">Late</string>
+    <string name="label_left_early">Left early</string>
+    <string name="label_missing">Missing checkout</string>
+    <string name="label_hours">Hours</string>
+    <string name="label_overtime">Overtime (h)</string>
+    <string name="my_attendance">My attendance</string>
+    <string name="my_profile">My profile</string>
+    <string name="change_password">Change password</string>
+    <string name="employee_view_only">You can view your records. Only an admin can correct them.</string>
+    <string name="previous_month">‹ Previous</string>
+    <string name="next_month">Next ›</string>
+    <string name="no_records_month">No attendance records this month.</string>
+    <string name="month_summary">Present %1$d · Absent %2$d · Late %3$d · Left early %4$d · Missing checkout %5$d\nHours %6$s · Overtime %7$s h</string>
+    <string name="my_record_details">In: %1$s\nOut: %2$s\n%3$s\n\nHours: %4$s\nOvertime: %5$s h\nVerified in: %6$s · out: %7$s</string>
+    <string name="missing_checkout_help">You didn\'t check out this day. Ask an admin to correct it.</string>
+    <string name="ok">OK</string>
+    <string name="label_employee_id">Employee ID</string>
+    <string name="label_status">Status</string>
+    <string name="profile_admin_only">To change these details, ask an admin.</string>
+    <string name="password_change_required">This is your first login. Please change the password the admin gave you before continuing.</string>
+    <string name="logged_out_password_required">Logged out. You must change your password to use the app.</string>
+
+    <!-- Face enrollment -->
+    <string name="enroll_title">Enroll face: %1$s</string>
+    <string name="enroll_inactive">Reactivate this employee before enrolling their face.</string>
+    <string name="enroll_progress">Sample %1$d of %2$d</string>
+    <string name="enroll_step_front">Look straight at the camera</string>
+    <string name="enroll_step_natural">Look straight again, with a natural expression</string>
+    <string name="enroll_step_side_a">Turn your head slightly to one side</string>
+    <string name="enroll_step_side_b">Now turn slightly to the other side</string>
+    <string name="enroll_step_natural_again">Look straight at the camera once more</string>
+    <string name="enroll_hold_still">Hold still…</string>
+    <string name="enroll_open_eyes">Keep your eyes open</string>
+    <string name="enroll_keep_level">Keep your head level (not tilted or looking up/down)</string>
+    <string name="enroll_retry_light">Face not clear. Trying again – check the lighting.</string>
+    <string name="enroll_all_captured">All %1$d samples captured</string>
+    <string name="enroll_ready">✓ Samples look consistent. Tap Save.</string>
+    <string name="enroll_inconsistent">The samples don\'t match each other well. Tap Start over, with better light and only this person in view.</string>
+    <string name="enroll_lowest">Lowest similarity between samples: %.2f</string>
+    <string name="start_over">Start over</string>
+    <string name="save_enrollment">Save</string>
+    <string name="sample_n">Face sample</string>
+    <string name="face_none_short">No face found</string>
+    <string name="face_many_short">Only one person, please</string>
+
+    <!-- Liveness -->
+    <string name="liveness_test">Liveness</string>
+    <string name="liveness_blink">Please BLINK</string>
+    <string name="liveness_smile">Please SMILE</string>
+    <string name="liveness_turn">Please TURN your head to the side</string>
+    <string name="liveness_passed">✓ Liveness passed: a real person</string>
+    <string name="liveness_timeout">✗ Liveness failed: not done in time</string>
+    <string name="liveness_face_changed">✗ Liveness failed: a different face appeared</string>
+
+    <!-- Attendance kiosk -->
+    <string name="kiosk_loading">Starting…</string>
+    <string name="kiosk_stand_in_front">Stand in front of the camera</string>
+    <string name="kiosk_one_person">One person at a time, please</string>
+    <string name="kiosk_no_templates">No enrolled faces yet. Ask an admin to enroll employees.</string>
+    <string name="kiosk_liveness_title">Checking you are a real person…</string>
+    <string name="kiosk_recognizing">Recognising…</string>
+    <string name="kiosk_face_unclear">Face not clear. Check the lighting.</string>
+    <string name="kiosk_not_recognized">Face not recognised</string>
+    <string name="kiosk_try_again">Please try again</string>
+    <string name="kiosk_try_pin">Try again, or tap Use PIN</string>
+    <string name="kiosk_hello">✓ Recognised</string>
+    <string name="kiosk_choose_action">Choose Check In or Check Out</string>
+    <string name="kiosk_saving">Saving…</string>
+    <string name="kiosk_not_recorded">Server unavailable. Attendance was NOT recorded. Please tell an admin.</string>
+    <string name="server_unavailable">Server unavailable</string>
+    <string name="templates_loaded">%1$d enrolled employees · updated %2$s</string>
+    <string name="check_in">Check In</string>
+    <string name="check_out">Check Out</string>
+    <string name="not_me">This isn\'t me</string>
+    <string name="use_pin">Use PIN</string>
+    <string name="pin_dialog_help">Use this only if face recognition doesn\'t work for you. PIN attendance is marked as PIN in the records.</string>
+    <string name="continue_button">Continue</string>
+
+    <!-- Search -->
+    <string name="search_records_hint">Search name or Employee ID</string>
+    <string name="search_employee_hint">Find employee (name or ID)</string>
+    <string name="all_matching">All %1$d matching employees</string>
+
+    <!-- Kiosk mode -->
+    <string name="kiosk_mode_switch">Kiosk mode: open Attendance when the app starts</string>
+    <string name="kiosk_mode_help">Use on the entrance tablet. To leave the attendance screen, an admin long-presses the "Attendance" title and logs in.</string>
+    <string name="kiosk_mode_on">Kiosk mode on. Next time the app starts it opens Attendance.</string>
+    <string name="kiosk_mode_off">Kiosk mode turned off on this device</string>
+    <string name="kiosk_locked">This is the attendance kiosk. An admin can leave it.</string>
+    <string name="admin_exit_title">Admin: leave kiosk</string>
+    <string name="admin_exit_help">Log in as an admin to leave the attendance screen.</string>
+    <string name="admin_exit_choose">Leave the kiosk</string>
+    <string name="exit_to_home">Go to the home screen (kiosk mode stays on)</string>
+    <string name="exit_kiosk_mode_off">Turn off kiosk mode on this device</string>
+    <string name="face_test_developer">Face test (developer)</string>
+
+    <!-- Report charts -->
+    <string name="chart_on_time">On time</string>
+    <string name="chart_late">Late</string>
+    <string name="chart_missing">Missing in/out</string>
+    <string name="chart_absent">Absent</string>
+    <string name="chart_counts">%1$d on time · %2$d late · %3$d absent</string>
+    <string name="chart_hours_tick">%1$dh</string>
+    <string name="chart_title_employees">Attendance by employee</string>
+    <string name="chart_title_days">Daily working hours: %1$s</string>
+    <string name="chart_days_note">Only days with a record are shown. Numbers under the bars are the day of the month.</string>
+    <string name="chart_no_data">No attendance in this period to chart.</string>
+    <string name="chart_employees_description">Chart of on-time, late and absent days for %1$d employees</string>
+    <string name="chart_days_description">Chart of working hours for %1$d days</string>
+
+    <!-- New look -->
+    <string name="home_welcome">Welcome to</string>
+    <string name="home_attendance_desc">Check in or out with your face at the office kiosk</string>
+    <string name="open_kiosk">Open kiosk</string>
+    <string name="home_employee_desc">My attendance, summary and profile</string>
+    <string name="home_admin_desc">Staff, records, reports and settings</string>
+    <string name="tile_employees">Employees</string>
+    <string name="tile_records">Records</string>
+    <string name="tile_reports">Reports</string>
+    <string name="tile_settings">Settings</string>
+    <string name="tile_admins">Admins</string>
+    <string name="dashboard_kiosk_section">Attendance kiosk</string>
+    <string name="dashboard_more_section">More</string>
+    <string name="kiosk_active_badge">Kiosk active</string>
+    <string name="report_options_title">Choose a report</string>
+
+    <!-- Manual entry: choosing the employee -->
+    <string name="choose_employee_prompt">Choose an employee</string>
+    <string name="choose_from_matches">Choose from %1$d matching employees</string>
+
+    <!-- Missing check-in -->
+    <string name="status_missing_checkin">Missing check-in</string>
+    <string name="correct_checkin_title">Add missing check-in</string>
+    <string name="correct_checkin_info">%1$s (%2$s)\n%3$s · checked out at %4$s without checking in\n\nEnter the time they actually arrived, after checking (e.g. with their manager).</string>
+    <string name="choose_checkin_time">Choose check-in time</string>
+    <string name="checkin_time_chosen">Check-in time: %1$s</string>
+    <string name="error_choose_checkin_time">Choose the check-in time</string>
+    <string name="error_checkin_before_checkout">Check-in must be before the check-out time</string>
+    <string name="absent_fix_title">Absent</string>
+    <string name="absent_fix_message">%1$s (%2$s) was marked absent on %3$s.\n\nAdd a manual entry for this day?</string>
+    <string name="add_manual_entry">Add manual entry</string>
+
+    <!-- Kiosk page -->
+    <string name="tile_kiosk">Kiosk</string>
+    <string name="kiosk_page_title">Kiosk</string>
+    <string name="kiosk_page_subtitle">The attendance kiosk on this device</string>
+    <string name="kiosk_section_device">This device</string>
+    <string name="reactivate_kiosk_button">Activate again (new kiosk key)</string>
+    <string name="open_kiosk_now">Open attendance screen now</string>
+
+    <!-- Employee attendance page (calendar) -->
+    <string name="wd_sun">Sun</string>
+    <string name="wd_mon">Mon</string>
+    <string name="wd_tue">Tue</string>
+    <string name="wd_wed">Wed</string>
+    <string name="wd_thu">Thu</string>
+    <string name="wd_fri">Fri</string>
+    <string name="wd_sat">Sat</string>
+    <string name="desc_previous_month">Previous month</string>
+    <string name="desc_next_month">Next month</string>
+    <string name="stat_short_present">Present</string>
+    <string name="stat_short_late">Late</string>
+    <string name="stat_short_absent">Absent</string>
+    <string name="stat_short_hours">Hours</string>
+    <string name="legend_no_record">Day off / no record</string>
+    <string name="day_by_day">Day by day</string>
+    <string name="time_bar_help">Bar: 07:00 to 19:00 · grey band = office hours</string>
+    <string name="attendance_subtitle">%1$s · Attendance</string>
+    <string name="no_attendance_month">No attendance in this month.</string>
+    <string name="times_in_out">%1$s → %2$s</string>
+    <string name="times_inside">In %1$s · still inside</string>
+    <string name="times_no_checkout">%1$s → no check-out</string>
+    <string name="times_no_checkin">No check-in → %1$s</string>
+    <string name="times_absent">No check-in</string>
+    <string name="hours_worked">%1$s h</string>
+    <string name="hours_with_overtime">%1$s h · overtime %2$s h</string>
+    <string name="hours_unknown">Hours unknown</string>
+    <string name="chip_on_time">On time</string>
+    <string name="chip_inside">Inside</string>
+    <string name="methods_in_out">%1$s · %2$s</string>
+    <string name="tap_to_fix">Tap to fix</string>
+    <string name="calendar_day_description">%1$s: %2$s</string>
+    <string name="re_enroll_face">Re-enroll</string>
+    <string name="no_record">No record</string>
+    <string name="day_off">Day off</string>
+    <string name="this_month">This month</string>
+    <string name="label_kiosk_pin">Kiosk PIN</string>
+    <string name="kiosk_pin_help">Used only if the face check fails</string>
+    <string name="label_contact_email">Email</string>
+    <string name="label_contact_phone">Phone</string>
+    <string name="label_contact_joined">Joined</string>
+
+    <!-- Kiosk page: deactivate -->
+    <string name="deactivate_kiosk_button">Deactivate this device</string>
+    <string name="deactivate_kiosk_title">Deactivate this device?</string>
+    <string name="deactivate_kiosk_message">This device will stop working as the attendance kiosk, and kiosk mode will be turned off. You can activate it again later.</string>
+    <string name="deactivate_kiosk_confirm">Deactivate</string>
+    <string name="kiosk_deactivated_toast">This device is no longer the attendance kiosk</string>
+</resources>

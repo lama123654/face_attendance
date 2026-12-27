@@ -1,0 +1,28 @@
+# ---- Android Studio / Gradle (from the template) ----
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+*.apk
+*.aab
+
+# ---- Python server: secrets and generated files ----
+backend/.env
+backend/venv/
+__pycache__/
+*.pyc
+
+# ---- Database backups (contain employee data) ----
+*backup*.sql
+attendance_backup.sql

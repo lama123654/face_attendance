@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Admin dashboard: number cards, shortcuts, today's list (kiosk settings have their own page) -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/ground"
+    android:orientation="vertical">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="20dp"
+            android:paddingTop="20dp"
+            android:paddingBottom="24dp">
+
+            <!-- Date, title and greeting -->
+            <TextView
+                android:id="@+id/textDate"
+                style="@style/Text.Attendance.Caption"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+
+            <TextView
+                android:id="@+id/screenTitle"
+                style="@style/Text.Attendance.ScreenTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <TextView
+                android:id="@+id/textWelcome"
+                style="@style/Text.Attendance.Caption"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp" />
+
+            <!-- Number cards, two per row (filled in by AdminHomeActivity) -->
+            <GridLayout
+                android:id="@+id/gridStats"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="-4dp"
+                android:layout_marginTop="14dp"
+                android:columnCount="2" />
+
+            <TextView
+                android:id="@+id/textOvertime"
+                style="@style/Text.Attendance.Caption"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp" />
+
+            <!-- Shortcuts: 3 x 2 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:baselineAligned="false"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:id="@+id/buttonEmployees"
+                    style="@style/Widget.Attendance.Tile"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1">
+
+                    <ImageView
+                        style="@style/Widget.Attendance.TileIcon"
+                        android:contentDescription="@null"
+                        android:src="@drawable/ic_people" />
+
+                    <TextView
+                        style="@style/Widget.Attendance.TileLabel"
+                        android:text="@string/tile_employees" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/buttonAttendanceRecords"
+                    style="@style/Widget.Attendance.Tile"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1">
+
+                    <ImageView
+                        style="@style/Widget.Attendance.TileIcon"
+                        android:contentDescription="@null"
+                        android:src="@drawable/ic_calendar" />
+
+                    <TextView
+                        style="@style/Widget.Attendance.TileLabel"
+                        android:text="@string/tile_records" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/buttonReports"
+                    style="@style/Widget.Attendance.Tile"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1">
+
+                    <ImageView
+                        style="@style/Widget.Attendance.TileIcon"
+                        android:contentDescription="@null"
+                        android:src="@drawable/ic_chart" />
+
+                    <TextView
+                        style="@style/Widget.Attendance.TileLabel"
+                        android:text="@string/tile_reports" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:baselineAligned="false"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:id="@+id/buttonSettings"
+                    style="@style/Widget.Attendance.Tile"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1">
+
+                    <ImageView
+                        style="@style/Widget.Attendance.TileIcon"
+                        android:contentDescription="@null"
+                        android:src="@drawable/ic_tune" />
+
+                    <TextView
+                        style="@style/Widget.Attendance.TileLabel"
+                        android:text="@string/tile_settings" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/buttonAdmins"
+                    style="@style/Widget.Attendance.Tile"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1">
+
+                    <ImageView
+                        style="@style/Widget.Attendance.TileIcon"
+                        android:contentDescription="@null"
+                        android:src="@drawable/ic_admins" />
+
+                    <TextView
+                        style="@style/Widget.Attendance.TileLabel"
+                        android:text="@string/tile_admins" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/buttonKiosk"
+                    style="@style/Widget.Attendance.Tile"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1">
+
+                    <ImageView
+                        style="@style/Widget.Attendance.TileIcon"
+                        android:contentDescription="@null"
+                        android:src="@drawable/ic_kiosk" />
+
+                    <TextView
+                        style="@style/Widget.Attendance.TileLabel"
+                        android:text="@string/tile_kiosk" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Today's attendance -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:background="@drawable/bg_card"
+                android:orientation="vertical"
+                android:paddingHorizontal="18dp"
+                android:paddingTop="16dp"
+                android:paddingBottom="8dp">
+
+                <TextView
+                    style="@style/Text.Attendance.Section"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="6dp"
+                    android:text="@string/todays_attendance" />
+
+                <LinearLayout
+                    android:id="@+id/listToday"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical" />
+
+                <TextView
+                    android:id="@+id/textTodayEmpty"
+                    style="@style/Text.Attendance.Caption"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingVertical="8dp"
+                    android:text="@string/no_attendance_today"
+                    android:visibility="gone" />
+
+                <TextView
+                    android:id="@+id/textUpdated"
+                    style="@style/Text.Attendance.Caption"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="44dp"
+                    android:gravity="center_vertical"
+                    android:text="@string/status_checking"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <!-- More -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:gravity="center_horizontal"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/buttonLogout"
+                    style="?attr/borderlessButtonStyle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/logout"
+                    android:textColor="@color/bad" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

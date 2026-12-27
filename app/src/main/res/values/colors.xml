@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App colours: calm indigo on soft white cards -->
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="brand">#3B4FD8</color>          <!-- main accent: buttons, highlights -->
+    <color name="brand_dark">#2A3AB0</color>
+    <color name="brand_soft">#E8EBFD</color>     <!-- light accent behind icons -->
+    <color name="brand_on_dark">#DDE2FF</color>  <!-- light text on the accent colour -->
+
+    <color name="ground">#F3F5FB</color>         <!-- screen background -->
+    <color name="card">#FFFFFF</color>
+    <color name="ink">#161A33</color>            <!-- main text -->
+    <color name="ink_soft">#5B6178</color>       <!-- secondary text -->
+    <color name="line">#E2E5F0</color>
+
+    <color name="good">#1E8E5A</color>
+    <color name="good_text">#17683F</color>
+    <color name="good_soft">#E3F5EC</color>
+    <color name="warn">#B45309</color>
+    <color name="warn_text">#9A4A08</color>
+    <color name="warn_soft">#FEF1E2</color>
+    <color name="bad">#C2362F</color>
+    <color name="bad_text">#A52A24</color>
+    <color name="bad_soft">#FCE8E6</color>
+    <color name="neutral_soft">#EEF0F6</color>
+
+    <!-- Kiosk (dark) -->
+    <color name="kiosk_ground">#0E1124</color>
+    <color name="kiosk_card">#171B33</color>
+    <color name="kiosk_text_soft">#A9B0CC</color>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Colours used by the attendance charts in Reports -->
+<resources>
+    <color name="chart_on_time">#2E9D5B</color>
+    <color name="chart_late">#E8962E</color>
+    <color name="chart_missing">#9E9E9E</color>
+    <color name="chart_absent">#D64545</color>
+</resources>

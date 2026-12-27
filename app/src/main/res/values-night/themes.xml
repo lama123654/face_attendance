@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The app keeps its light look when the phone is in dark mode
+     (the kiosk screen is dark already). The theme is in values/themes.xml. -->
+<resources>
+</resources>
