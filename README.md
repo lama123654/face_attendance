@@ -158,4 +158,4 @@ Server features were tested with automated scripts against a test database (atte
 
 ## Licence
 
-© 2026 Serina Tamang. All rights reserved. This repository is shared for academic assessment.
+© 2026 Amrit Lama . All rights reserved. This repository is shared for academic assessment.
